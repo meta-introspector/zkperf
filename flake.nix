@@ -2,6 +2,8 @@
   description = "zkPerf - Zero-Knowledge Performance Monitoring";
 
   inputs = {
+    # erdfa-publish and linux-perf-data are git submodules (needs Nix >= 2.27)
+    self.submodules = true;
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     flake-utils.url = "github:numtide/flake-utils";
     rust-overlay = {
